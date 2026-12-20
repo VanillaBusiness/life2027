@@ -1,0 +1,25 @@
+LIFE 2027 – OFFLINE VERSION
+===========================
+
+Everything in this folder runs on your own device. There is no account, no server and no Claude link. Your data is saved in the browser on whichever device opens the app, and is never sent anywhere.
+
+ON YOUR COMPUTER
+1. Unzip the folder and keep it somewhere safe, e.g. Documents.
+2. Double-click index.html. It opens in your browser and works offline.
+3. Always open it the same way (same file, same browser). Each browser keeps its own copy of the data.
+   Tip: bookmark the page so you open the same file each time.
+
+ON YOUR IPHONE
+iPhones can't run an app straight from a file in the Files app. To get it on your home screen, the folder needs to be served once from a web address:
+1. Put this folder on any free static host you control (e.g. GitHub Pages). The host only serves the app's files; your data stays on your phone.
+2. Open that address in Safari, tap Share, then "Add to Home Screen".
+3. Open it once while online. After that it works with no connection, full screen like an app.
+Use it from the home-screen icon: Safari can clear data for websites you haven't visited for a while, but home-screen apps are kept.
+
+MOVING DATA BETWEEN DEVICES
+The phone and the computer each keep their own data; they do not sync.
+Settings > Download backup saves a .json file (on iPhone it opens the Share sheet, so choose "Save to Files").
+Settings > Import backup on the other device loads it. Items are added or updated; nothing is deleted.
+
+KEEP BACKUPS
+Clearing your browser's website data will erase the app's data on that device. Download a backup now and then.
